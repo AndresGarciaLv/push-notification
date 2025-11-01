@@ -1,0 +1,32 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "pushnotifications-98043",
+          "appId": "1:95089916093:android:02f052f1bf41acb9f0dfd4",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "pushnotifications-98043",
+          "appId": "1:95089916093:ios:99c071a356799fd5f0dfd4",
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "pushnotifications-98043",
+          "configurations": {
+            "android": "1:95089916093:android:02f052f1bf41acb9f0dfd4",
+            "ios": "1:95089916093:ios:99c071a356799fd5f0dfd4",
+            "macos": "1:95089916093:ios:99c071a356799fd5f0dfd4",
+            "web": "1:95089916093:web:4efdd21aae852609f0dfd4",
+            "windows": "1:95089916093:web:1a1dbfbdeadc69cbf0dfd4"
+          }
+        }
+      }
+    }
+  }
+}
